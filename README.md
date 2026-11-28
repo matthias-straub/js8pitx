@@ -13,7 +13,7 @@ observe the applicable amateur-radio regulations and band plan.
 The signal is generated directly on GPIO4. `--freq` is the actual RF carrier
 frequency in Hz, not a transceiver dial frequency plus an audio offset.
 
-Not enough power? Look at my cheap HF amplifier project for rpitx: [rpitx amplifier](https://github.com/matthias-straub/Simple-HF-Power-Output-Stage-for-rpitx)
+Not enough power? Look at my cheap HF amplifier project: [rpitx amplifier](https://github.com/matthias-straub/Simple-HF-Power-Output-Stage-for-rpitx)
 
 ## JS8 speed modes
 
